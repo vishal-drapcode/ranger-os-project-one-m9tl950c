@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+  <html lang="en">
+
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+
+  <title>About Us</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@300;400;500;600;700&family=Roboto+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  <script>
+  
+  tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        primary: "#2563eb",
+        secondary: "#64748b",
+        background: "#ffffff",
+        surface: "#f8fafc",
+        text: "#1e293b",
+        muted: "#94a3b8",
+        border: "#e2e8f0"
+      },
+      fontFamily: {"sans":["Inter","sans-serif"],"serif":["Playfair Display","serif"],"mono":["Roboto Mono","monospace"]}
+    }
+  }
+}
+
+  </script>
+  </head>
+  <body>
+  <nav id="navbar" class="bg-surface border-b border-border font-sans">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a href="index.html" class="text-xl font-bold text-primary hover:text-secondary transition-colors duration-200">
+          YourBrand
+        </a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex md:items-center md:space-x-8">
+        <a href="index.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">
+          Home
+        </a>
+        <a href="about.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">
+          About
+        </a>
+        <a href="testimonials.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">
+          Testimonials
+        </a>
+        <a href="submit-testimonial.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">
+          Submit Testimonial
+        </a>
+        <a href="contact.html" class="text-text hover:text-primary transition-colors duration-200 font-medium">
+          Contact
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <div class="md:hidden">
+        <button id="mobile-menu-button" type="button" class="text-text hover:text-primary focus:outline-none focus:ring-2 focus:ring-primary rounded-md p-2 transition-colors duration-200" aria-label="Toggle menu" aria-expanded="false">
+          <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            <path id="close-icon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden border-t border-border">
+    <div class="px-4 pt-2 pb-4 space-y-1">
+      <a href="index.html" class="block px-3 py-2 rounded-md text-text hover:text-primary hover:bg-background transition-colors duration-200 font-medium">
+        Home
+      </a>
+      <a href="about.html" class="block px-3 py-2 rounded-md text-text hover:text-primary hover:bg-background transition-colors duration-200 font-medium">
+        About
+      </a>
+      <a href="testimonials.html" class="block px-3 py-2 rounded-md text-text hover:text-primary hover:bg-background transition-colors duration-200 font-medium">
+        Testimonials
+      </a>
+      <a href="submit-testimonial.html" class="block px-3 py-2 rounded-md text-text hover:text-primary hover:bg-background transition-colors duration-200 font-medium">
+        Submit Testimonial
+      </a>
+      <a href="contact.html" class="block px-3 py-2 rounded-md text-text hover:text-primary hover:bg-background transition-colors duration-200 font-medium">
+        Contact
+      </a>
+    </div>
+  </div>
+</nav>
+  <main>
+  <section id="company-story" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4 md:px-6 lg:px-8">
+    <!-- Hero Image -->
+    <div class="mb-12 md:mb-16">
+      <img 
+        src="https://picsum.photos/seed/about/1200/600" 
+        alt="About Us" 
+        class="w-full h-64 md:h-96 object-cover rounded-lg shadow-lg"
+      />
+    </div>
+
+    <!-- Company Story Content -->
+    <div class="max-w-4xl mx-auto">
+      <!-- Main Heading -->
+      <div class="text-center mb-12">
+        <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold text-text mb-4">
+          Our Story
+        </h1>
+        <p class="font-sans text-lg md:text-xl text-muted">
+          Building excellence through dedication and passion
+        </p>
+      </div>
+
+      <!-- Story Content -->
+      <div class="space-y-8 mb-16">
+        <div class="bg-surface rounded-lg p-6 md:p-8 shadow-md">
+          <p class="font-sans text-base md:text-lg text-text leading-relaxed">
+            Founded with a vision to transform the industry, our company has grown from humble beginnings into a trusted partner for businesses and individuals alike. Our journey has been marked by unwavering commitment to quality, innovation, and customer satisfaction.
+          </p>
+        </div>
+
+        <div class="bg-surface rounded-lg p-6 md:p-8 shadow-md">
+          <p class="font-sans text-base md:text-lg text-text leading-relaxed">
+            Every day, we strive to exceed expectations and deliver solutions that make a real difference. Our approach combines cutting-edge expertise with a personal touch, ensuring that each client receives the attention and results they deserve.
+          </p>
+        </div>
+      </div>
+
+      <!-- Mission & Values Grid -->
+      <div class="grid md:grid-cols-2 gap-8 mb-16">
+        <!-- Mission -->
+        <div class="bg-surface rounded-lg p-6 md:p-8 shadow-md">
+          <div class="mb-4">
+            <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+            </div>
+            <h2 class="font-serif text-2xl md:text-3xl font-bold text-text mb-3">
+              Our Mission
+            </h2>
+          </div>
+          <p class="font-sans text-base text-text leading-relaxed">
+            To empower our customers with exceptional products and services that enhance their lives and businesses, while maintaining the highest standards of integrity and excellence.
+          </p>
+        </div>
+
+        <!-- Vision -->
+        <div class="bg-surface rounded-lg p-6 md:p-8 shadow-md">
+          <div class="mb-4">
+            <div class="w-12 h-12 bg-secondary rounded-lg flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+              </svg>
+            </div>
+            <h2 class="font-serif text-2xl md:text-3xl font-bold text-text mb-3">
+              Our Vision
+            </h2>
+          </div>
+          <p class="font-sans text-base text-text leading-relaxed">
+            To be recognized as the industry leader, setting new benchmarks for quality, innovation, and customer satisfaction while fostering long-term relationships built on trust.
+          </p>
+        </div>
+      </div>
+
+      <!-- Core Values -->
+      <div class="bg-surface rounded-lg p-6 md:p-8 shadow-md">
+        <h2 class="font-serif text-2xl md:text-3xl font-bold text-text mb-6 text-center">
+          Our Core Values
+        </h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Value 1 -->
+          <div class="text-center">
+            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-3">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-text mb-2">
+              Excellence
+            </h3>
+            <p class="font-sans text-sm text-muted">
+              Committed to the highest quality in everything we do
+            </p>
+          </div>
+
+          <!-- Value 2 -->
+          <div class="text-center">
+            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-3">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-text mb-2">
+              Integrity
+            </h3>
+            <p class="font-sans text-sm text-muted">
+              Building trust through honest and ethical practices
+            </p>
+          </div>
+
+          <!-- Value 3 -->
+          <div class="text-center">
+            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-3">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-text mb-2">
+              Innovation
+            </h3>
+            <p class="font-sans text-sm text-muted">
+              Embracing new ideas and creative solutions
+            </p>
+          </div>
+
+          <!-- Value 4 -->
+          <div class="text-center">
+            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-3">
+              <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-lg font-bold text-text mb-2">
+              Customer Focus
+            </h3>
+            <p class="font-sans text-sm text-muted">
+              Putting customer satisfaction at the heart of our business
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="max-w-3xl mx-auto text-center mb-12 md:mb-16">
+      <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl text-text mb-4">Meet Our Team</h2>
+      <p class="font-sans text-lg text-muted">Dedicated professionals committed to delivering excellence and exceptional service to every client.</p>
+    </div>
+
+    <!-- Team Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+      <!-- Team Member 1 -->
+      <div class="bg-surface rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-square bg-primary/10 flex items-center justify-center">
+          <svg class="w-24 h-24 text-primary/30" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+          </svg>
+        </div>
+        <div class="p-6">
+          <h3 class="font-serif text-xl md:text-2xl text-text mb-1">Sarah Johnson</h3>
+          <p class="font-sans text-primary font-medium mb-3">Founder & CEO</p>
+          <p class="font-sans text-muted text-sm leading-relaxed">With over 15 years of industry experience, Sarah leads our team with vision and dedication to customer success.</p>
+        </div>
+      </div>
+
+      <!-- Team Member 2 -->
+      <div class="bg-surface rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-square bg-secondary/10 flex items-center justify-center">
+          <svg class="w-24 h-24 text-secondary/30" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+          </svg>
+        </div>
+        <div class="p-6">
+          <h3 class="font-serif text-xl md:text-2xl text-text mb-1">Michael Chen</h3>
+          <p class="font-sans text-primary font-medium mb-3">Head of Operations</p>
+          <p class="font-sans text-muted text-sm leading-relaxed">Michael ensures seamless delivery and operational excellence, bringing efficiency to every project we undertake.</p>
+        </div>
+      </div>
+
+      <!-- Team Member 3 -->
+      <div class="bg-surface rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-square bg-primary/10 flex items-center justify-center">
+          <svg class="w-24 h-24 text-primary/30" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+          </svg>
+        </div>
+        <div class="p-6">
+          <h3 class="font-serif text-xl md:text-2xl text-text mb-1">Emily Rodriguez</h3>
+          <p class="font-sans text-primary font-medium mb-3">Customer Success Lead</p>
+          <p class="font-sans text-muted text-sm leading-relaxed">Emily champions our customer-first approach, ensuring every client receives personalized attention and support.</p>
+        </div>
+      </div>
+
+      <!-- Team Member 4 -->
+      <div class="bg-surface rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-square bg-secondary/10 flex items-center justify-center">
+          <svg class="w-24 h-24 text-secondary/30" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+          </svg>
+        </div>
+        <div class="p-6">
+          <h3 class="font-serif text-xl md:text-2xl text-text mb-1">David Thompson</h3>
+          <p class="font-sans text-primary font-medium mb-3">Technical Director</p>
+          <p class="font-sans text-muted text-sm leading-relaxed">David drives innovation and technical excellence, keeping us at the forefront of industry standards.</p>
+        </div>
+      </div>
+
+      <!-- Team Member 5 -->
+      <div class="bg-surface rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-square bg-primary/10 flex items-center justify-center">
+          <svg class="w-24 h-24 text-primary/30" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+          </svg>
+        </div>
+        <div class="p-6">
+          <h3 class="font-serif text-xl md:text-2xl text-text mb-1">Lisa Patel</h3>
+          <p class="font-sans text-primary font-medium mb-3">Marketing Manager</p>
+          <p class="font-sans text-muted text-sm leading-relaxed">Lisa crafts compelling stories and builds meaningful connections between our brand and valued customers.</p>
+        </div>
+      </div>
+
+      <!-- Team Member 6 -->
+      <div class="bg-surface rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300">
+        <div class="aspect-square bg-secondary/10 flex items-center justify-center">
+          <svg class="w-24 h-24 text-secondary/30" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+          </svg>
+        </div>
+        <div class="p-6">
+          <h3 class="font-serif text-xl md:text-2xl text-text mb-1">James Wilson</h3>
+          <p class="font-sans text-primary font-medium mb-3">Quality Assurance Lead</p>
+          <p class="font-sans text-muted text-sm leading-relaxed">James maintains our high standards, ensuring every deliverable meets our commitment to quality and excellence.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="achievements" class="py-16 md:py-24 bg-background">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+      <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl text-text mb-4">Our Achievements</h2>
+      <p class="font-sans text-lg text-muted">Recognition and milestones that reflect our commitment to excellence and customer satisfaction</p>
+    </div>
+
+    <!-- Achievements Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 max-w-6xl mx-auto">
+      
+      <!-- Achievement Card 1 -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8 text-center">
+        <div class="inline-flex items-center justify-center w-16 h-16 md:w-20 md:h-20 bg-primary rounded-full mb-4">
+          <svg class="w-8 h-8 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+          </svg>
+        </div>
+        <h3 class="font-serif text-xl md:text-2xl text-text mb-2">Industry Excellence Award</h3>
+        <p class="font-sans text-muted mb-3">2023</p>
+        <p class="font-sans text-text">Recognized for outstanding service quality and customer satisfaction ratings</p>
+      </div>
+
+      <!-- Achievement Card 2 -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8 text-center">
+        <div class="inline-flex items-center justify-center w-16 h-16 md:w-20 md:h-20 bg-secondary rounded-full mb-4">
+          <svg class="w-8 h-8 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+          </svg>
+        </div>
+        <h3 class="font-serif text-xl md:text-2xl text-text mb-2">10,000+ Happy Customers</h3>
+        <p class="font-sans text-muted mb-3">Milestone Reached</p>
+        <p class="font-sans text-text">Proud to have served over ten thousand satisfied customers worldwide</p>
+      </div>
+
+      <!-- Achievement Card 3 -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8 text-center">
+        <div class="inline-flex items-center justify-center w-16 h-16 md:w-20 md:h-20 bg-primary rounded-full mb-4">
+          <svg class="w-8 h-8 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+          </svg>
+        </div>
+        <h3 class="font-serif text-xl md:text-2xl text-text mb-2">ISO 9001 Certified</h3>
+        <p class="font-sans text-muted mb-3">Quality Management</p>
+        <p class="font-sans text-text">Certified for maintaining the highest standards in quality management systems</p>
+      </div>
+
+      <!-- Achievement Card 4 -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8 text-center">
+        <div class="inline-flex items-center justify-center w-16 h-16 md:w-20 md:h-20 bg-secondary rounded-full mb-4">
+          <svg class="w-8 h-8 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path>
+          </svg>
+        </div>
+        <h3 class="font-serif text-xl md:text-2xl text-text mb-2">4.9/5 Customer Rating</h3>
+        <p class="font-sans text-muted mb-3">Average Score</p>
+        <p class="font-sans text-text">Consistently high ratings across all customer feedback platforms</p>
+      </div>
+
+      <!-- Achievement Card 5 -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8 text-center">
+        <div class="inline-flex items-center justify-center w-16 h-16 md:w-20 md:h-20 bg-primary rounded-full mb-4">
+          <svg class="w-8 h-8 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+          </svg>
+        </div>
+        <h3 class="font-serif text-xl md:text-2xl text-text mb-2">Global Reach</h3>
+        <p class="font-sans text-muted mb-3">50+ Countries</p>
+        <p class="font-sans text-text">Serving customers across six continents with localized support</p>
+      </div>
+
+      <!-- Achievement Card 6 -->
+      <div class="bg-surface rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 p-6 md:p-8 text-center">
+        <div class="inline-flex items-center justify-center w-16 h-16 md:w-20 md:h-20 bg-secondary rounded-full mb-4">
+          <svg class="w-8 h-8 md:w-10 md:h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+          </svg>
+        </div>
+        <h3 class="font-serif text-xl md:text-2xl text-text mb-2">Innovation Leader</h3>
+        <p class="font-sans text-muted mb-3">2022 & 2023</p>
+        <p class="font-sans text-text">Awarded for pioneering solutions that enhance customer experience</p>
+      </div>
+
+    </div>
+
+    <!-- Stats Bar -->
+    <div class="mt-16 md:mt-20 bg-surface rounded-lg shadow-md p-8 md:p-12">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
+        <div class="text-center">
+          <div class="font-serif text-3xl md:text-4xl lg:text-5xl text-primary mb-2">15+</div>
+          <div class="font-sans text-sm md:text-base text-muted">Years Experience</div>
+        </div>
+        <div class="text-center">
+          <div class="font-serif text-3xl md:text-4xl lg:text-5xl text-primary mb-2">98%</div>
+          <div class="font-sans text-sm md:text-base text-muted">Client Retention</div>
+        </div>
+        <div class="text-center">
+          <div class="font-serif text-3xl md:text-4xl lg:text-5xl text-primary mb-2">24/7</div>
+          <div class="font-sans text-sm md:text-base text-muted">Customer Support</div>
+        </div>
+        <div class="text-center">
+          <div class="font-serif text-3xl md:text-4xl lg:text-5xl text-primary mb-2">100+</div>
+          <div class="font-sans text-sm md:text-base text-muted">Team Members</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer id="site-footer" class="bg-surface border-t border-border font-sans">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <!-- Main Footer Content -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+      <!-- About Section -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">About Us</h3>
+        <p class="text-muted text-sm leading-relaxed">
+          We believe in the power of authentic testimonials to build trust and showcase real experiences.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li>
+            <a href="index.html" class="text-muted hover:text-primary transition-colors text-sm">Home</a>
+          </li>
+          <li>
+            <a href="about.html" class="text-muted hover:text-primary transition-colors text-sm">About</a>
+          </li>
+          <li>
+            <a href="testimonials.html" class="text-muted hover:text-primary transition-colors text-sm">Testimonials</a>
+          </li>
+          <li>
+            <a href="submit-testimonial.html" class="text-muted hover:text-primary transition-colors text-sm">Submit Testimonial</a>
+          </li>
+          <li>
+            <a href="contact.html" class="text-muted hover:text-primary transition-colors text-sm">Contact</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Contact</h3>
+        <ul class="space-y-2 text-sm">
+          <li class="text-muted">
+            <span class="block">Email:</span>
+            <a href="mailto:info@example.com" class="text-primary hover:underline">info@example.com</a>
+          </li>
+          <li class="text-muted">
+            <span class="block">Phone:</span>
+            <a href="tel:+1234567890" class="text-primary hover:underline">+1 (234) 567-890</a>
+          </li>
+          <li class="text-muted">
+            <span class="block">Address:</span>
+            <span>123 Main Street, City, State 12345</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div>
+        <h3 class="text-text font-semibold text-lg mb-4">Follow Us</h3>
+        <div class="flex space-x-4">
+          <a href="#" aria-label="Facebook" class="w-10 h-10 bg-background border border-border rounded-lg flex items-center justify-center text-muted hover:text-primary hover:border-primary transition-all shadow-sm hover:shadow-md">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="w-10 h-10 bg-background border border-border rounded-lg flex items-center justify-center text-muted hover:text-primary hover:border-primary transition-all shadow-sm hover:shadow-md">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="w-10 h-10 bg-background border border-border rounded-lg flex items-center justify-center text-muted hover:text-primary hover:border-primary transition-all shadow-sm hover:shadow-md">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="w-10 h-10 bg-background border border-border rounded-lg flex items-center justify-center text-muted hover:text-primary hover:border-primary transition-all shadow-sm hover:shadow-md">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="pt-8 border-t border-border">
+      <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+        <p class="text-muted text-sm text-center md:text-left">
+          &copy; <span id="current-year"></span> Your Company. All rights reserved.
+        </p>
+        <div class="flex space-x-6">
+          <a href="#" class="text-muted hover:text-primary transition-colors text-sm">Privacy Policy</a>
+          <a href="#" class="text-muted hover:text-primary transition-colors text-sm">Terms of Service</a>
+          <a href="#" class="text-muted hover:text-primary transition-colors text-sm">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+  <script>
+  (function() {
+  const navbar = document.getElementById('navbar');
+  if (!navbar) return;
+
+  const menuButton = navbar.querySelector('#mobile-menu-button');
+  const mobileMenu = navbar.querySelector('#mobile-menu');
+  const menuIcon = navbar.querySelector('#menu-icon');
+  const closeIcon = navbar.querySelector('#close-icon');
+
+  if (!menuButton || !mobileMenu || !menuIcon || !closeIcon) return;
+
+  menuButton.addEventListener('click', function() {
+    const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+    
+    menuButton.setAttribute('aria-expanded', !isExpanded);
+    mobileMenu.classList.toggle('hidden');
+    menuIcon.classList.toggle('hidden');
+    closeIcon.classList.toggle('hidden');
+  });
+})();
+
+(function() {
+  const footer = document.getElementById('site-footer');
+  if (!footer) return;
+  
+  const yearSpan = footer.querySelector('#current-year');
+  if (yearSpan) {
+    yearSpan.textContent = new Date().getFullYear();
+  }
+})();
+  </script>
+  <script src="globalScript.js"></script>
+  </body>
+  </html>
